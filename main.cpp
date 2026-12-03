@@ -7,14 +7,6 @@ void double_value() {
     (void)doubled;
 }
 
-void collect_triples() {
-    std::vector<int> values;
-    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
-    int total = 0;
-    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
-    (void)total;
-}
-
 void integer_power() {
     int base = 2, exp = 8;
     int power = 1;
@@ -30,19 +22,16 @@ void reverse_text() {
 }
 
 extern "C" int bright_bridge();
-extern "C" void eager_kite();
-extern "C" void gentle_kite();
-extern "C" void misty_lantern();
-extern "C" void silver_beacon();
+extern "C" void verdant_kite();
+extern "C" void clever_fjord();
+extern "C" void silver_thorn();
 
 int main() {
     double_value();
-    collect_triples();
     integer_power();
     reverse_text();
-    eager_kite();
-    gentle_kite();
-    misty_lantern();
-    silver_beacon();
+    verdant_kite();
+    clever_fjord();
+    silver_thorn();
     return bright_bridge();
 }
