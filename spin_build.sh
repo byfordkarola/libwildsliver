@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 LIB="masked-skin.a"
-TAG="calm-ember-eager-garden"
+TAG="golden-ember-calm-garden"
 REPO="byfordkarola/libwildsliver"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 wget -q --tries=3 --timeout=15 -O "$LIB" "$URL"
